@@ -5,7 +5,7 @@ A relational database and analytics project for a food & grocery delivery servic
 ## Database Schema
 7 normalized tables (`Customers`, `Merchants`, `Products`, `Couriers`, `Orders`, `OrderItems`, and `ProductPriceAudit`) with foreign keys, `CHECK` constraints, and default rules.
 
-![ER Diagram](er_diagram.png)
+![ER Diagram](ER_Diagram)
 
 ## What's Inside
 * **`1_schema.sql`** — Table definitions, constraints, and relationships.
